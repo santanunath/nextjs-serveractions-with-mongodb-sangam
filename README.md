@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+
+## Tested: 
+http://192.168.0.102:3000/user-management (ok)
+
+http://192.168.0.102:3000/theory/client-page-example (not ok)
+
+http://192.168.0.102:3000/theory/server-page-example (not ok)
+
+
 ## Getting Started
 
 First, run the development server:
