@@ -6,7 +6,7 @@ export default function Home() {
     <div>
       <h1>Server Actions</h1>
 
-   <Link href="/dashboard">Dashboard</Link>
+   <Link href="/user-management">User Management</Link>
    <Link href="/dashboard">Dashboard</Link>
    <Link href="/dashboard">Dashboard</Link>
 
