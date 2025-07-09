@@ -1,3 +1,15 @@
+
+export const addNewUserFormInitialState = {
+  firstName: "",
+  lastName: "",
+  email: "",
+  address: "",
+};
+
+
+
+
+
 export const addNewUserFormControls = [
   {
     name: "firstName",
@@ -24,10 +36,3 @@ export const addNewUserFormControls = [
     type: "input",
   },
 ];
-
-export const addNewUserFormInitialState = {
-  firstName: "",
-  lastName: "",
-  email: "",
-  address: "",
-};
