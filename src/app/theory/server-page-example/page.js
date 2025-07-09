@@ -1,7 +1,10 @@
 import { fetchListOfProducts } from "@/actions";
 
-async function ServerActionsExample() {
-  const products = await fetchListOfProducts();
+
+async function ServerActionsExample() 
+{
+  const products = await fetchListOfProducts(); //call API actions
+  
   console.log(products);
 
   return (
@@ -16,6 +19,7 @@ async function ServerActionsExample() {
       </ul>
     </div>
   );
-}
+
+} //ServerActionsExample()
 
 export default ServerActionsExample;
