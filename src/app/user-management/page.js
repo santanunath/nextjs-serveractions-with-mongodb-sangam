@@ -5,7 +5,7 @@ import SingleUserCard from "@/components/single-user-card";
 
 async function UserManagement() 
 {
-  const getListOfUsers = await fetchUsersAction();
+  const getListOfUsers = await fetchUsersAction(); //call API actions
 
   console.log(getListOfUsers);
 
@@ -30,6 +30,6 @@ async function UserManagement()
     </div>
   );
 
-} //UserManagement
+} //UserManagement()
 
 export default UserManagement;
