@@ -3,24 +3,40 @@
 import { fetchListOfProducts } from "@/actions";
 import { useEffect, useState } from "react";
 
-function ClientPageExample() {
+
+function ClientPageExample() 
+{
+  
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  async function getListOfProducts() {
-    setLoading(true);
-    const data = await fetchListOfProducts();
-    console.log(data);
-    if (data) {
-      setProducts(data);
-      setLoading(false);
-    }
-  }
 
+  // the function getListOfProducts() 
+  // will run once before page losds
+  // ------
   useEffect(() => {
     getListOfProducts();
   }, []);
+  
 
+  async function getListOfProducts() 
+  {
+    setLoading(true);
+    const data = await fetchListOfProducts(); //call API actions
+    console.log(data);
+    
+    if (data) 
+    {
+      setProducts(data);
+      setLoading(false);
+    }
+    
+  } //getListOfProducts()
+
+
+  
+
+  
   if (loading) return <h1>Loading data! Please wait</h1>;
 
   return (
@@ -35,6 +51,7 @@ function ClientPageExample() {
       </ul>
     </div>
   );
-}
+
+} //ClientPageExample()
 
 export default ClientPageExample;
