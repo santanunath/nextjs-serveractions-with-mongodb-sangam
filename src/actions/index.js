@@ -4,77 +4,100 @@ import connectToDB from "@/database";
 import User from "@/models/user";
 import { revalidatePath } from "next/cache";
 
-// add new user action
+
+// ADD new user action
 // --------------
-export async function addNewUserAction(formData, pathToRevalidate) {
+export async function addNewUserAction(formData, pathToRevalidate) 
+{
   await connectToDB();
 
-  try {
+  try 
+  {
     //validate data using joi/ other packages you can use
 
     const newlyCreatedUser = await User.create(formData);
-    if (newlyCreatedUser) {
+    
+    if (newlyCreatedUser) 
+    {
       revalidatePath(pathToRevalidate);
       return {
         success: true,
         message: "User added successfully",
       };
-    } else {
+    } 
+    else 
+    {
       return {
         success: false,
         message: "Some error occured! Please try again",
       };
     }
-  } catch (error) {
+    
+  } 
+  catch (error) 
+  {
     console.log(error);
     return {
       success: false,
       message: "Some error occured! Please try again",
     };
   }
+  
 }
 
 
 
 
-// fetch users actions
+
+// FETCH users actions
 // ----------
-export async function fetchUsersAction() {
+export async function fetchUsersAction() 
+{
   await connectToDB();
-  try {
+  
+  try 
+  {
     const listOfUsers = await User.find({});
-    if (listOfUsers) {
+    
+    if (listOfUsers) 
+    {
       return {
         success: true,
         data: JSON.parse(JSON.stringify(listOfUsers)),
       };
-    } else {
+    } 
+    else 
+    {
       return {
         success: false,
         message: "Some error occured! Please try again",
       };
     }
-  } catch (error) {
+    
+  } 
+  catch (error) 
+  {
     console.log(error);
     return {
       success: false,
       message: "Some error occured! Please try again",
     };
   }
+  
 }
 
 
 
-// edit a user action
+
+// EDIT a user action
 // ---------
-export async function editUserAction(
-  currentUserID,
-  formData,
-  pathToRevalidate
-) {
+export async function editUserAction(currentUserID, formData, pathToRevalidate
+) 
+{
   await connectToDB();
 
-  try {
+  try 
+  {
     const { firstName, lastName, email, address } = formData;
 
     const updatedUser = await User.findOneAndUpdate(
@@ -84,54 +107,72 @@ export async function editUserAction(
       { firstName, email, lastName, address },
       { new: true }
     );
-    if (updatedUser) {
+    
+    if (updatedUser) 
+    {
       revalidatePath(pathToRevalidate);
       return {
         success: true,
         message: "User updated successfully",
       };
-    } else {
+    } 
+    else 
+    {
       return {
         success: false,
         message: "Not able to update the user! Please try again",
       };
     }
-  } catch (error) {
+    
+  } 
+  catch (error) 
+  {
     console.log(error);
     return {
       success: false,
       message: "Some error occured! Please try again",
     };
   }
+  
 }
 
 
 
 
-// delete a user action
+// DELETE a user action
 // -----------
-export async function deleteUserAction(currentUserID, pathToRevalidate) {
+export async function deleteUserAction(currentUserID, pathToRevalidate) 
+{
   await connectToDB();
-  try {
+  
+  try 
+  {
     const deletedUser = await User.findByIdAndDelete(currentUserID);
 
-    if (deletedUser) {
+    if (deletedUser) 
+    {
       revalidatePath(pathToRevalidate);
       return {
         success: true,
         message: "User deleted successfully",
       };
-    } else {
+    } 
+    else 
+    {
       return {
         success: false,
         message: "Not able perform delete operation! Please try again later",
       };
     }
-  } catch (error) {
+    
+  } 
+  catch (error) 
+  {
     console.log(error);
     return {
       success: false,
       message: "Some error occured! Please try again",
     };
   }
+  
 }
