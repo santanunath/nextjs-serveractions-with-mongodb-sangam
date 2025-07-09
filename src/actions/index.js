@@ -4,8 +4,8 @@ import connectToDB from "@/database";
 import User from "@/models/user";
 import { revalidatePath } from "next/cache";
 
-//add new user action
-
+// add new user action
+// --------------
 export async function addNewUserAction(formData, pathToRevalidate) {
   await connectToDB();
 
@@ -34,7 +34,11 @@ export async function addNewUserAction(formData, pathToRevalidate) {
   }
 }
 
-//fetch users actions
+
+
+
+// fetch users actions
+// ----------
 export async function fetchUsersAction() {
   await connectToDB();
   try {
@@ -59,7 +63,10 @@ export async function fetchUsersAction() {
   }
 }
 
-//edit a user action
+
+
+// edit a user action
+// ---------
 export async function editUserAction(
   currentUserID,
   formData,
@@ -98,8 +105,11 @@ export async function editUserAction(
   }
 }
 
-//delete a user action
 
+
+
+// delete a user action
+// -----------
 export async function deleteUserAction(currentUserID, pathToRevalidate) {
   await connectToDB();
   try {
