@@ -2,9 +2,14 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 
 ## Tech Stack
-- Nextjs v14.2.11
-- Reactjs v18.2.0
+- Nextjs v14.2.3
+- Reactjs v18
 - Mongoose (Mongodb)
+- Radix-ui
+- clsx
+- lucide-react
+- tailwind
+
       
 ## Nextjs v14/15 application structure 
 'public' and 'src/app' folders are created automatically.   
