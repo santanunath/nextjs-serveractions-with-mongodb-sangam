@@ -2,7 +2,9 @@ import { fetchUsersAction } from "@/actions";
 import AddNewUser from "@/components/add-new-user";
 import SingleUserCard from "@/components/single-user-card";
 
-async function UserManagement() {
+
+async function UserManagement() 
+{
   const getListOfUsers = await fetchUsersAction();
 
   console.log(getListOfUsers);
@@ -23,9 +25,11 @@ async function UserManagement() {
         ) : (
           <h3>No users found! Please create one</h3>
         )}
+
       </div>
     </div>
   );
-}
+
+} //UserManagement
 
 export default UserManagement;
