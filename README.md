@@ -17,7 +17,7 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 - all ACTIONS (API substitute) are defined inside '/src/actions/' folder
 - all 'ui components' are defined inside '/src/components/' folder 
 - db connection is defined inside '/src/dbConfig/' folder
-- all db model schema are defined inside folder /src/models/
+- all 'db model schema' are defined inside '/src/models/' folder
 - all utilities (tokens, mailers) are defined inside '/src/helpers/' folder
 
 
