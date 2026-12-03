@@ -13,20 +13,20 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
       
 ## Nextjs v14/15 application structure 
 'public' and 'src/app' folders are created automatically.   
-- all 'pages' in nextjs must be defined inside folder /src/app/
-- all ACTIONS (API substitute) in nextjs defined inside folder /src/actions/
-- all 'ui components' are defined inside folder /src/components/ 
-- db connection is defined inside folder /src/dbConfig/
+- all 'pages' must be defined inside '/src/app/' folder
+- all ACTIONS (API substitute) are defined inside '/src/actions/' folder
+- all 'ui components' are defined inside '/src/components/' folder 
+- db connection is defined inside '/src/dbConfig/' folder
 - all db model schema are defined inside folder /src/models/
-- all utilities (tokens, mailers) are defined inside folder /src/helpers/
+- all utilities (tokens, mailers) are defined inside '/src/helpers/' folder
 
 
 ## Tested: 
-http://192.168.0.102:3000/user-management (ok)
+http://host-ip:3000/user-management (ok)
 
-http://192.168.0.102:3000/theory/client-page-example (not ok)
+http://host-ip:3000/theory/client-page-example (not ok)
 
-http://192.168.0.102:3000/theory/server-page-example (not ok)
+http://host-ip:3000/theory/server-page-example (not ok)
 
 
 ## Getting Started
@@ -43,8 +43,12 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
+Open  
+http://localhost:3000   
+(or)  
+http://host-ip:3000  
+with your browser to see the result.
+  
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
